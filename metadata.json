@@ -1,0 +1,6 @@
+{
+  "name": "Benchwork — Creator, Health & Property Utility Suite",
+  "description": "Fast client-side workbench for image optimization, aspect/DPI resizing, palette & watermark tools, QR generation, evidence-based fitness calculators, and regional real estate calculators.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
